@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SysPet - last hour report</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="report" data-mood="happy">
+  <header>
+    <h1>Last-hour report</h1>
+    <p class="who" id="who">loading...</p>
+    <nav><a href="index.html">back to the pet</a> · <button onclick="window.print()">print / save PDF</button></nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>CPU and memory</h2>
+      <p class="legend"><span><i style="background:#c0392b"></i>CPU %</span><span><i style="background:#2f7fb5"></i>Memory used %</span><span>dashed = CPU tired threshold</span></p>
+      <svg id="chart" class="chart" viewBox="0 0 800 260" role="img" aria-label="CPU and memory over the last hour"></svg>
+    </section>
+
+    <section class="card">
+      <h2>Summary</h2>
+      <table id="summary"></table>
+    </section>
+
+    <section class="card">
+      <h2>Alerts in the last hour</h2>
+      <table id="alert-table"></table>
+    </section>
+
+    <section class="card">
+      <h2>Mood time</h2>
+      <p id="mood-time">-</p>
+    </section>
+  </main>
+
+  <script src="loader.js"></script>
+  <script src="report.js"></script>
+</body>
+</html>
