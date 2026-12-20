@@ -8,10 +8,10 @@
 
 | Part | Branch | Owner | Files |
 |---|---|---|---|
-| The senses (collect and log) | `senses` | TODO | `collector/collect.sh`, `evidence/stress-diary/experiment.sh` |
-| The face and skeleton (web, start/stop, connected laptops) | `face` | TODO | `web/`, `start.sh`, `stop.sh`, `share.sh` |
-| The brain (predict) | `brain` | TODO | `brain/predict.sh` |
-| The guard dog (protect) | `guard-dog` | TODO | `guard/guard.sh`, `guard/allowlist.txt` |
+| The senses (collect and log) | `senses` | Malak | `collector/collect.sh`, `evidence/stress-diary/experiment.sh` |
+| The face and skeleton (web, start/stop, connected laptops) | `face` | Laila | `web/`, `start.sh`, `stop.sh`, `share.sh` |
+| The brain (predict) | `brain` | Malak | `brain/predict.sh` |
+| The guard dog (protect) | `guard-dog` | Laila | `guard/guard.sh`, `guard/allowlist.txt` |
 
 | Mood | Face | Drawn by |
 |---|---|---|
